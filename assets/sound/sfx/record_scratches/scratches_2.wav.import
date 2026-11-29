@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://t4mwmih46cu"
-path="res://.godot/imported/Audio 2.wav-ba6406f275f1ea25a8132d1851625448.sample"
+path="res://.godot/imported/scratches_2.wav-982190f69a7acd7a70270a82a05dec09.sample"
 
 [deps]
 
-source_file="res://assets/sound/sfx/ingredients/Audio 2.wav"
-dest_files=["res://.godot/imported/Audio 2.wav-ba6406f275f1ea25a8132d1851625448.sample"]
+source_file="res://assets/sound/sfx/record_scratches/scratches_2.wav"
+dest_files=["res://.godot/imported/scratches_2.wav-982190f69a7acd7a70270a82a05dec09.sample"]
 
 [params]
 

@@ -6,7 +6,7 @@ class_name Workstation
 @export var highlight : Sprite2D = null
 var active : bool = false
 @onready var ingredient_sprite : AnimatedSprite2D = $ingredient_sprite
-@onready var sfx : AudioStreamPlayer = $AudioStreamPlayer
+@onready var sfx : IngredientSFX = $AudioStreamPlayer
 var runic : bool = false
 @export var rune : Rune
 @export var magic_pop : AnimatedSprite2D
@@ -80,4 +80,5 @@ func force_hide_magic_pop():
 
 
 func pickup_sfx() -> void:
+	sfx.stream = sfx.return_random_sfx()
 	sfx.play()

@@ -1,4 +1,4 @@
-[gd_scene load_steps=96 format=3 uid="uid://cb2lak3w8b1s8"]
+[gd_scene load_steps=112 format=3 uid="uid://cb2lak3w8b1s8"]
 
 [ext_resource type="Script" path="res://scenes/game/kitchen.gd" id="1_737en"]
 [ext_resource type="PackedScene" uid="uid://d3ew6f33rvhla" path="res://scenes/game/burger_portal.tscn" id="2_ng540"]
@@ -7,12 +7,12 @@
 [ext_resource type="Script" path="res://scenes/game/workstation.gd" id="3_ualts"]
 [ext_resource type="Texture2D" uid="uid://cepn6n10mxw45" path="res://assets/images/environment/kitchen/restaurant_fg/kitchen_object_trash_atlastexture.tres" id="4_fh5w6"]
 [ext_resource type="SpriteFrames" uid="uid://di6fbw0pgmqfi" path="res://assets/images/environment/kitchen/restaurant_bg/kitchen_window_spriteframes.tres" id="4_gx61c"]
-[ext_resource type="AudioStream" uid="uid://coi3vy3ct2vsf" path="res://assets/sound/sfx/game/record_riff_1.wav" id="5_byxb7"]
+[ext_resource type="AudioStream" uid="uid://coi3vy3ct2vsf" path="res://assets/sound/sfx/record_scratches/record_riff_1.wav" id="5_byxb7"]
 [ext_resource type="SpriteFrames" uid="uid://8n3ejah1lcnb" path="res://assets/images/environment/kitchen/restaurant_bg/kitchen_sign_spriteframes.tres" id="5_l5lse"]
 [ext_resource type="Texture2D" uid="uid://bxydn1v4n65po" path="res://assets/images/environment/kitchen/restaurant_bg/restaurant_bg_windowframe.png" id="5_v7g7i"]
-[ext_resource type="AudioStream" uid="uid://bklpam3oo3qwb" path="res://assets/sound/sfx/game/record_riff_2.wav" id="6_gxoov"]
+[ext_resource type="AudioStream" uid="uid://bklpam3oo3qwb" path="res://assets/sound/sfx/record_scratches/record_riff_2.wav" id="6_gxoov"]
 [ext_resource type="Texture2D" uid="uid://bae5v51mhtdfs" path="res://assets/images/environment/kitchen/restaurant_bg/Restaurant_bg_stools.png" id="6_hsy50"]
-[ext_resource type="AudioStream" uid="uid://drq0sdl5f1u3a" path="res://assets/sound/sfx/game/record_riff_3.wav" id="7_rmxbh"]
+[ext_resource type="AudioStream" uid="uid://drq0sdl5f1u3a" path="res://assets/sound/sfx/record_scratches/record_riff_3.wav" id="7_rmxbh"]
 [ext_resource type="SpriteFrames" uid="uid://e64v81dublgv" path="res://assets/images/graphics/missed_burger_frames.tres" id="8_hjo3x"]
 [ext_resource type="AudioStream" uid="uid://b34rn41nkyiii" path="res://assets/sound/sfx/game/wallsplat_sfx_1.wav" id="9_v7osa"]
 [ext_resource type="SpriteFrames" uid="uid://cube2vyexgvdu" path="res://assets/images/environment/kitchen/restaurant_bg/fly_spriteframes.tres" id="10_8tahq"]
@@ -83,15 +83,31 @@
 [ext_resource type="Texture2D" uid="uid://c02c1gnb7fte3" path="res://assets/images/environment/kitchen/ingredients/rune_f_highlight.png" id="67_egv5x"]
 [ext_resource type="Texture2D" uid="uid://b8vuxekfn5lcw" path="res://assets/images/environment/kitchen/ingredients/rune_g.png" id="69_vjywy"]
 [ext_resource type="Texture2D" uid="uid://4vrmc0nkg8b6" path="res://assets/images/environment/kitchen/ingredients/rune_g_highlight.png" id="70_xgkgw"]
-[ext_resource type="AudioStream" uid="uid://b21yb6j4ac27q" path="res://assets/sound/sfx/ingredients/Audio 1.wav" id="72_xeuwm"]
-[ext_resource type="AudioStream" uid="uid://t4mwmih46cu" path="res://assets/sound/sfx/ingredients/Audio 2.wav" id="75_0mhcu"]
+[ext_resource type="AudioStream" uid="uid://e5g3k25ob5cn" path="res://assets/sound/sfx/ingredients/Bun.wav" id="72_e5m3y"]
+[ext_resource type="AudioStream" uid="uid://b21yb6j4ac27q" path="res://assets/sound/sfx/record_scratches/scratches_1.wav" id="72_xeuwm"]
+[ext_resource type="Script" path="res://scenes/game/ingredient_sfx.gd" id="73_wj2nb"]
+[ext_resource type="AudioStream" uid="uid://t4mwmih46cu" path="res://assets/sound/sfx/record_scratches/scratches_2.wav" id="75_0mhcu"]
 [ext_resource type="PackedScene" uid="uid://dx40ogvqdtrjl" path="res://scenes/spectrum_analyzer.tscn" id="75_3eqe0"]
-[ext_resource type="AudioStream" uid="uid://dqhwxqwy02ye7" path="res://assets/sound/sfx/ingredients/Audio 3.wav" id="78_561hm"]
+[ext_resource type="AudioStream" uid="uid://26l7ns5fwi6r" path="res://assets/sound/sfx/record_scratches/scratches_5.wav" id="76_clnas"]
+[ext_resource type="AudioStream" uid="uid://dqhwxqwy02ye7" path="res://assets/sound/sfx/record_scratches/scratches_3.wav" id="78_561hm"]
 [ext_resource type="Texture2D" uid="uid://bbb6i15nmydl6" path="res://assets/images/environment/kitchen/restaurant_fg/kitchen_object_mop_atlastexture.tres" id="80_3mxko"]
-[ext_resource type="AudioStream" uid="uid://bij4ekbp7uk5q" path="res://assets/sound/sfx/ingredients/Audio 4.wav" id="81_e5mek"]
-[ext_resource type="AudioStream" uid="uid://dskoriivrw0j1" path="res://assets/sound/sfx/ingredients/Audio 5.wav" id="84_bu33w"]
-[ext_resource type="AudioStream" uid="uid://c1y64ivbgr1rg" path="res://assets/sound/sfx/ingredients/Audio 6.wav" id="88_viy47"]
-[ext_resource type="AudioStream" uid="uid://26l7ns5fwi6r" path="res://assets/sound/sfx/ingredients/Audio 7.wav" id="91_0pw16"]
+[ext_resource type="AudioStream" uid="uid://dunfrlldr045r" path="res://assets/sound/sfx/ingredients/Burger.wav" id="80_fuwih"]
+[ext_resource type="AudioStream" uid="uid://bij4ekbp7uk5q" path="res://assets/sound/sfx/record_scratches/scratches_4.wav" id="81_e5mek"]
+[ext_resource type="AudioStream" uid="uid://dskoriivrw0j1" path="res://assets/sound/sfx/record_scratches/scratches_6.wav" id="84_bu33w"]
+[ext_resource type="AudioStream" uid="uid://bsbf1frqdk36h" path="res://assets/sound/sfx/ingredients/Lettuce.wav" id="85_4gvgb"]
+[ext_resource type="AudioStream" uid="uid://c1y64ivbgr1rg" path="res://assets/sound/sfx/record_scratches/scratches_7.wav" id="86_qodx0"]
+[ext_resource type="AudioStream" uid="uid://bap7emfe6dvvn" path="res://assets/sound/sfx/record_scratches/scratches_9.wav" id="87_ldpko"]
+[ext_resource type="AudioStream" uid="uid://caok08heu4ia0" path="res://assets/sound/sfx/ingredients/Ketchup and Mustard.wav" id="88_4qghr"]
+[ext_resource type="AudioStream" uid="uid://6fp7d0edulkj" path="res://assets/sound/sfx/record_scratches/scratches_11.wav" id="88_dcybe"]
+[ext_resource type="AudioStream" uid="uid://bh2a0pa0ar268" path="res://assets/sound/sfx/ingredients/Tomato.wav" id="91_3cagk"]
+[ext_resource type="AudioStream" uid="uid://c0pmomw3fl201" path="res://assets/sound/sfx/record_scratches/scratches_8.wav" id="92_y7v3m"]
+[ext_resource type="AudioStream" uid="uid://cjnhfdqmy7cq4" path="res://assets/sound/sfx/record_scratches/scratches_10.wav" id="93_lwxtj"]
+[ext_resource type="AudioStream" uid="uid://4ooi4p1iqfs2" path="res://assets/sound/sfx/record_scratches/scratches_12.wav" id="94_lgya4"]
+[ext_resource type="AudioStream" uid="uid://b44icxh7mvx62" path="res://assets/sound/sfx/ingredients/Cheese.wav" id="97_nwjh8"]
+[ext_resource type="AudioStream" uid="uid://nvrk4xv258e2" path="res://assets/sound/sfx/record_scratches/scratches_13.wav" id="98_ctexh"]
+[ext_resource type="AudioStream" uid="uid://ckq3mijy2uhvv" path="res://assets/sound/sfx/record_scratches/scratches_14.wav" id="99_vu8hp"]
+[ext_resource type="AudioStream" uid="uid://bbuhm68erqo1g" path="res://assets/sound/sfx/record_scratches/scratches_15.wav" id="100_nkfl0"]
+[ext_resource type="AudioStream" uid="uid://daemxh1xhv8cs" path="res://assets/sound/sfx/record_scratches/scratches_16.wav" id="105_axi6p"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_dt4bo"]
 size = Vector2(40, 80)
@@ -397,9 +413,12 @@ sprite_frames = ExtResource("49_ife6o")
 animation = &"pop"
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="foreground/workstation_bun"]
-stream = ExtResource("72_xeuwm")
+stream = ExtResource("72_e5m3y")
 volume_db = -6.0
 bus = &"SFX"
+script = ExtResource("73_wj2nb")
+main_sfx = ExtResource("72_e5m3y")
+scratches = Array[AudioStreamWAV]([ExtResource("72_xeuwm"), ExtResource("78_561hm"), ExtResource("76_clnas")])
 
 [node name="workstation_meat" type="Area2D" parent="foreground" node_paths=PackedStringArray("highlight", "rune", "magic_pop", "spectrum_analyzer") groups=["Workstation"]]
 position = Vector2(177, 333)
@@ -461,6 +480,9 @@ animation = &"pop"
 stream = ExtResource("75_0mhcu")
 volume_db = -6.0
 bus = &"SFX"
+script = ExtResource("73_wj2nb")
+main_sfx = ExtResource("80_fuwih")
+scratches = Array[AudioStreamWAV]([ExtResource("75_0mhcu"), ExtResource("81_e5mek"), ExtResource("84_bu33w")])
 
 [node name="workstation_lettuce" type="Area2D" parent="foreground" node_paths=PackedStringArray("highlight", "rune", "magic_pop", "spectrum_analyzer") groups=["Workstation"]]
 position = Vector2(297, 349)
@@ -521,6 +543,9 @@ animation = &"pop"
 stream = ExtResource("78_561hm")
 volume_db = -6.0
 bus = &"SFX"
+script = ExtResource("73_wj2nb")
+main_sfx = ExtResource("85_4gvgb")
+scratches = Array[AudioStreamWAV]([ExtResource("86_qodx0"), ExtResource("87_ldpko"), ExtResource("88_dcybe")])
 
 [node name="workstation_tomato" type="Area2D" parent="foreground" node_paths=PackedStringArray("highlight", "rune", "magic_pop", "spectrum_analyzer") groups=["Workstation"]]
 position = Vector2(393, 349)
@@ -582,6 +607,9 @@ animation = &"pop"
 stream = ExtResource("81_e5mek")
 volume_db = -6.0
 bus = &"SFX"
+script = ExtResource("73_wj2nb")
+main_sfx = ExtResource("91_3cagk")
+scratches = Array[AudioStreamWAV]([ExtResource("92_y7v3m"), ExtResource("93_lwxtj"), ExtResource("94_lgya4")])
 
 [node name="workstation_cheese" type="Area2D" parent="foreground" node_paths=PackedStringArray("highlight", "rune", "magic_pop", "spectrum_analyzer") groups=["Workstation"]]
 position = Vector2(491, 349)
@@ -643,6 +671,9 @@ animation = &"pop"
 stream = ExtResource("84_bu33w")
 volume_db = -6.0
 bus = &"SFX"
+script = ExtResource("73_wj2nb")
+main_sfx = ExtResource("97_nwjh8")
+scratches = Array[AudioStreamWAV]([ExtResource("98_ctexh"), ExtResource("99_vu8hp"), ExtResource("100_nkfl0")])
 
 [node name="workstation_ketchup" type="Area2D" parent="foreground" node_paths=PackedStringArray("highlight", "rune", "magic_pop", "spectrum_analyzer") groups=["Workstation"]]
 position = Vector2(563, 349)
@@ -701,9 +732,12 @@ sprite_frames = ExtResource("49_ife6o")
 animation = &"pop"
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="foreground/workstation_ketchup"]
-stream = ExtResource("88_viy47")
+stream = ExtResource("88_4qghr")
 volume_db = -6.0
 bus = &"SFX"
+script = ExtResource("73_wj2nb")
+main_sfx = ExtResource("88_4qghr")
+scratches = Array[AudioStreamWAV]([ExtResource("105_axi6p"), ExtResource("94_lgya4"), ExtResource("93_lwxtj")])
 
 [node name="workstation_mustard" type="Area2D" parent="foreground" node_paths=PackedStringArray("highlight", "rune", "magic_pop", "spectrum_analyzer") groups=["Workstation"]]
 position = Vector2(611, 349)
@@ -762,9 +796,13 @@ sprite_frames = ExtResource("49_ife6o")
 animation = &"pop"
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="foreground/workstation_mustard"]
-stream = ExtResource("91_0pw16")
+stream = ExtResource("88_4qghr")
 volume_db = -6.0
+pitch_scale = 1.1
 bus = &"SFX"
+script = ExtResource("73_wj2nb")
+main_sfx = ExtResource("88_4qghr")
+scratches = Array[AudioStreamWAV]([ExtResource("105_axi6p"), ExtResource("94_lgya4"), ExtResource("93_lwxtj")])
 
 [node name="SpectrumAnalyzer" parent="foreground" instance=ExtResource("75_3eqe0")]
 audio_bus_id = 1

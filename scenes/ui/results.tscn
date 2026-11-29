@@ -5,7 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://dfhf6gxb6fcal" path="res://assets/images/environment/kitchen/shutter_door_x4.png" id="3_6hv8a"]
 [ext_resource type="AudioStream" uid="uid://bheo2sfqxamw7" path="res://assets/sound/sfx/game/alarm-bell.wav" id="3_lwp1g"]
 [ext_resource type="LabelSettings" uid="uid://caxy0xglfp5b0" path="res://assets/theme/fonts/scoreboard_labelsettings.tres" id="3_wqw0x"]
-[ext_resource type="AudioStream" uid="uid://bbuhm68erqo1g" path="res://assets/sound/sfx/menu/record_scratch_3.wav" id="4_es4qc"]
+[ext_resource type="AudioStream" uid="uid://bbuhm68erqo1g" path="res://assets/sound/sfx/record_scratches/scratches_15.wav" id="4_es4qc"]
 [ext_resource type="Script" path="res://scenes/ui/vfx/receipt_sprite.gd" id="4_j5aw5"]
 [ext_resource type="AudioStream" uid="uid://pq7tsuo68bxg" path="res://assets/sound/sfx/menu/Slap_1.wav" id="5_gqi7n"]
 [ext_resource type="Texture2D" uid="uid://o6b7fbyfqep" path="res://assets/images/graphics/menu/icons/receipt_sprite.png" id="5_obtjp"]
