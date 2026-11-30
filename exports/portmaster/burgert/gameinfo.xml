@@ -1,15 +1,12 @@
- <?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <gameList>
   <game>
     <path>./Burgert.sh</path>
-    <name>Burgert</name>
-    <desc>Burgert is a Game With BURGERS.
-
-Mmmmmm. Delicious.</desc>
+    <name>burgert</name>
+    <desc>Chef Style arcade game.</desc>
     <releasedate>20261130T000000</releasedate>
     <developer>LettucePie</developer>
-    <publisher>LettucePie</publisher>
     <genre>Arcade</genre>
-    <image>./burgert/itch_cover_a.png</image>
+    <image>./burgert/screenshot.png</image>
   </game>
 </gameList>
